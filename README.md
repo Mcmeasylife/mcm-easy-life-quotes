@@ -1,0 +1,1 @@
+Mcm Easy Life par aapko mileingi Hindi mein Shayari ki rachnain aur hindi mein quotes alag alag topics per jaise ki Shayari on eyes, aansu par shayari, waqt par shayari, bharose par shayari, toote dil par shayari, breakup shayari, love shayari, motivational shayari etc. https://www.mcmeasylife.in/
